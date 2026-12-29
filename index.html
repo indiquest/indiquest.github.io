@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090711">
+<title>INDI-QUEST | Gaming Beyond Limits</title>
+<style>
+:root {
+  --bg:#090711;
+  --panel:#151020;
+  --purple:#a855f7;
+  --pink:#d36bff;
+  --text:#ffffff;
+  --muted:#b9aecb;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  background:var(--bg); color:var(--text);
+  font-family:Arial,sans-serif; overflow-x:hidden;
+}
+a { text-decoration:none; color:inherit; }
+.container { width:90%; max-width:1150px; margin:auto; }
+header {
+  position:sticky; top:0; z-index:100;
+  background:#090711ed; backdrop-filter:blur(15px);
+  border-bottom:1px solid #a855f733;
+}
+.navbar {
+  height:75px; display:flex; justify-content:space-between;
+  align-items:center;
+}
+.logo { font-size:23px; font-weight:900; letter-spacing:1px; }
+.logo span { color:var(--pink); }
+.nav-links { display:flex; gap:25px; align-items:center; }
+.nav-links a { color:var(--muted); font-size:14px; transition:.3s; }
+.nav-links a:hover { color:white; }
+.btn {
+  display:inline-block; padding:12px 22px; border:0; border-radius:8px;
+  background:linear-gradient(135deg,#a855f7,#7134ce);
+  color:white; font-weight:bold; cursor:pointer; transition:.3s;
+}
+.btn:hover { transform:translateY(-3px); box-shadow:0 0 25px #a855f788; }
+.menu-btn {
+  display:none; background:none; border:0; color:white; font-size:25px;
+}
+.hero {
+  min-height:650px; display:flex; align-items:center;
+  justify-content:center; text-align:center; position:relative;
+  background:
+  linear-gradient(#09071199,#090711),
+  url("https://images.unsplash.com/photo-1511512578047-dfb367046420?w=1600")
+  center/cover;
+}
+.hero-content { max-width:850px; padding:50px 15px; animation:fadeUp 1s ease; }
+.eyebrow { color:#d5aaff; letter-spacing:4px; font-size:12px; font-weight:bold; }
+.hero h1 { font-size:clamp(42px,8vw,85px); line-height:1.05; margin:25px 0; }
+.gradient {
+  background:linear-gradient(90deg,#fff,#d9a5ff,#9c63ff);
+  background-clip:text; -webkit-background-clip:text; color:transparent;
+}
+.hero p { color:var(--muted); font-size:17px; line-height:1.8; margin-bottom:30px; }
+.hero-buttons { display:flex; justify-content:center; gap:15px; flex-wrap:wrap; }
+.btn-outline { background:transparent; border:1px solid #a855f7; }
+section { padding:85px 0; }
+.section-title { text-align:center; margin-bottom:45px; }
+.section-title h2 { font-size:clamp(30px,5vw,45px); margin:12px 0; }
+.section-title p { color:var(--muted); line-height:1.7; }
+.grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+.genre-card {
+  padding:35px 25px; border:1px solid #a855f733; border-radius:15px;
+  background:linear-gradient(145deg,#211332,#100c19); transition:.3s;
+}
+.genre-card:hover {
+  transform:translateY(-8px); border-color:var(--purple);
+  box-shadow:0 10px 35px #a855f722;
+}
+.genre-icon { font-size:45px; margin-bottom:20px; }
+.genre-card h3 { margin-bottom:12px; font-size:21px; }
+.genre-card p { color:var(--muted); line-height:1.7; }
+.game-card {
+  overflow:hidden; background:var(--panel);
+  border:1px solid #a855f733; border-radius:15px; transition:.3s;
+}
+.game-card:hover { transform:translateY(-7px); border-color:var(--purple); }
+.game-image {
+  height:210px; background-size:cover; background-position:center;
+  display:flex; align-items:end; padding:15px;
+}
+.game-image span {
+  background:#8b3dce; padding:6px 12px; border-radius:5px;
+  font-size:11px; font-weight:bold;
+}
+.game-info { padding:22px; }
+.game-info h3 { margin-bottom:10px; font-size:21px; }
+.game-info p {
+  color:var(--muted); font-size:14px; line-height:1.7; margin-bottom:20px;
+}
+.disabled-btn { opacity:.55; cursor:not-allowed; }
+.about {
+  background:linear-gradient(120deg,#1b1230,#100d1c);
+  border:1px solid #a855f733; border-radius:20px; padding:45px;
+  display:grid; grid-template-columns:1.3fr 1fr; gap:35px; align-items:center;
+}
+.about h2 { font-size:40px; margin:15px 0; }
+.about p { color:var(--muted); line-height:1.9; }
+.stats { display:grid; grid-template-columns:1fr 1fr; gap:15px; }
+.stat { background:#ffffff08; padding:22px; border:1px solid #a855f733; border-radius:12px; }
+.stat strong { display:block; font-size:30px; color:#d7adff; }
+.stat span { color:var(--muted); font-size:13px; }
+.account { text-align:center; background:radial-gradient(circle at center,#48206b55,transparent 65%); }
+.account p { color:var(--muted); margin:15px 0 25px; }
+.contact-box {
+  text-align:center; background:#151020; border:1px solid #a855f744;
+  border-radius:18px; padding:45px 20px;
+}
+.contact-box p { color:var(--muted); margin:15px 0 25px; }
+.modal {
+  display:none; position:fixed; inset:0; z-index:200; background:#000c;
+  align-items:center; justify-content:center; padding:20px;
+}
+.modal.active { display:flex; }
+.modal-box {
+  background:#191126; border:1px solid #a855f7; border-radius:15px;
+  padding:30px; width:100%; max-width:380px; position:relative;
+}
+.modal-box h2 { margin-bottom:20px; }
+.modal-box input {
+  display:block; width:100%; padding:13px; margin:12px 0;
+  background:#0d0915; border:1px solid #a855f755;
+  border-radius:7px; color:white; outline:none;
+}
+.modal-box .btn { width:100%; margin-top:10px; }
+.close {
+  position:absolute; right:18px; top:12px; background:none;
+  border:0; color:white; font-size:25px; cursor:pointer;
+}
+#accountMessage { margin-top:12px; color:#d7adff; font-size:13px; }
+footer { border-top:1px solid #a855f733; padding:28px 0; color:var(--muted); text-align:center; font-size:13px; }
+@keyframes fadeUp {
+  from {opacity:0;transform:translateY(30px);}
+  to {opacity:1;transform:translateY(0);}
+}
+@media(max-width:760px) {
+  .nav-links {
+    display:none; position:absolute; top:75px; left:0; width:100%;
+    background:#100c19; flex-direction:column; padding:25px;
+  }
+  .nav-links.active { display:flex; }
+  .menu-btn { display:block; }
+  .navbar .nav-cta { display:none; }
+  .grid { grid-template-columns:1fr; }
+  .about { grid-template-columns:1fr; padding:25px; }
+  .hero { min-height:580px; }
+  section { padding:60px 0; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="container navbar">
+    <a href="#home" class="logo">INDI-<span>QUEST</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a><a href="#genres">Genres</a>
+      <a href="#games">Games</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="btn nav-cta" onclick="openModal('login')">Login</button>
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle menu">☰</button>
+  </div>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">INDEPENDENT GAMING STUDIO</div>
+    <h1>ENTER NEW WORLDS.<br><span class="gradient">MAKE YOUR QUEST.</span></h1>
+    <p>Welcome to Indi-Quest. Discover new worlds, experience high-speed racing and begin unforgettable adventures.</p>
+    <div class="hero-buttons">
+      <a href="#games" class="btn">Explore Games</a>
+      <a href="#about" class="btn btn-outline">About Studio</a>
+    </div>
+  </div>
+</section>
+<section id="genres">
+  <div class="container">
+    <div class="section-title">
+      <div class="eyebrow">EXPLORE OUR UNIVERSE</div>
+      <h2>Choose Your <span class="gradient">Adventure</span></h2>
+      <p>Three worlds. Endless possibilities.</p>
+    </div>
+    <div class="grid">
+      <article class="genre-card"><div class="genre-icon">🌍</div><h3>Open World</h3><p>Explore massive environments, discover hidden locations and create your own journey.</p></article>
+      <article class="genre-card"><div class="genre-icon">🏎️</div><h3>Racing</h3><p>Experience speed, master difficult tracks and become the ultimate racing champion.</p></article>
+      <article class="genre-card"><div class="genre-icon">🧭</div><h3>Adventure</h3><p>Discover mysteries, complete missions and explore exciting new stories.</p></article>
+    </div>
+  </div>
+</section>
+<section id="games">
+  <div class="container">
+    <div class="section-title">
+      <div class="eyebrow">OUR GAME LIBRARY</div>
+      <h2>Featured <span class="gradient">Games</span></h2>
+      <p>Our gaming journey is just beginning.</p>
+    </div>
+    <div class="grid">
+      <article class="game-card">
+        <div class="game-image" style="background-image:url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900')"><span>COMING SOON</span></div>
+        <div class="game-info"><h3>Open World Project</h3><p>An exciting world filled with exploration and possibilities.</p><button class="btn disabled-btn" disabled>Coming Soon</button></div>
+      </article>
+      <article class="game-card">
+        <div class="game-image" style="background-image:url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=900')"><span>COMING SOON</span></div>
+        <div class="game-info"><h3>Racing Project</h3><p>Get ready for an exciting high-speed racing experience.</p><button class="btn disabled-btn" disabled>Coming Soon</button></div>
+      </article>
+      <article class="game-card">
+        <div class="game-image" style="background-image:url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900')"><span>COMING SOON</span></div>
+        <div class="game-info"><h3>Adventure Project</h3><p>A mysterious adventure awaits those brave enough to explore.</p><button class="btn disabled-btn" disabled>Coming Soon</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="about">
+  <div class="container">
+    <div class="about">
+      <div>
+        <div class="eyebrow">WHO WE ARE</div>
+        <h2>Small Studio.<br><span class="gradient">Big Imagination.</span></h2>
+        <p>Indi-Quest is an independent gaming brand focused on creating exciting open-world, racing and adventure experiences. Our mission is to bring imagination to life through games and unforgettable experiences. We are at the beginning of our journey. The best is yet to come!</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>03</strong><span>Game Genres</span></div>
+        <div class="stat"><strong>∞</strong><span>Possibilities</span></div>
+        <div class="stat"><strong>2026</strong><span>Journey Begins</span></div>
+        <div class="stat"><strong>IQ</strong><span>Our Identity</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="account">
+  <div class="container">
+    <div class="eyebrow">JOIN OUR COMMUNITY</div>
+    <h2>Become Part Of <span class="gradient">Indi-Quest</span></h2>
+    <p>Create an account and get ready for our upcoming gaming experiences.</p>
+    <button class="btn" onclick="openModal('signup')">Create Account</button>
+  </div>
+</section>
+<section id="contact">
+  <div class="container">
+    <div class="contact-box">
+      <div class="eyebrow">GET IN TOUCH</div>
+      <h2>Ready For Your Next Quest?</h2>
+      <p>Stay connected with Indi-Quest. More gaming updates coming soon!</p>
+      <a class="btn" href="mailto:hello@indi-quest.example">Contact Us</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="container">
+    <p>© <span id="year"></span> INDI-QUEST. All Rights Reserved.</p>
+    <p style="margin-top:8px">EXPLORE • RACE • ADVENTURE</p>
+  </div>
+</footer>
+<div class="modal" id="accountModal">
+  <div class="modal-box">
+    <button class="close" onclick="closeModal()" aria-label="Close">×</button>
+    <h2 id="modalTitle">Login</h2>
+    <form id="accountForm">
+      <input type="text" id="username" placeholder="Username" required style="display:none">
+      <input type="email" id="email" placeholder="Email Address" required>
+      <input type="password" id="password" placeholder="Password" required minlength="6">
+      <button class="btn" type="submit" id="submitBtn">Login</button>
+    </form>
+    <p id="accountMessage"></p>
+  </div>
+</div>
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+
+let currentMode = "login";
+
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("active");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("navLinks").classList.remove("active");
+  });
+});
+
+function openModal(mode) {
+  currentMode = mode;
+  document.getElementById("accountModal").classList.add("active");
+  document.getElementById("accountForm").reset();
+  document.getElementById("accountMessage").textContent = "";
+  const signup = mode === "signup";
+  document.getElementById("modalTitle").textContent = signup ? "Create Account" : "Welcome Back";
+  document.getElementById("submitBtn").textContent = signup ? "Sign Up" : "Login";
+  document.getElementById("username").style.display = signup ? "block" : "none";
+  document.getElementById("username").required = signup;
+}
+
+function closeModal() {
+  document.getElementById("accountModal").classList.remove("active");
+}
+
+document.getElementById("accountForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  const message = document.getElementById("accountMessage");
+  if (currentMode === "signup") {
+    message.textContent = "Demo only: connect a secure authentication service to create accounts.";
+  } else {
+    message.textContent = "Demo only: secure login is not connected yet.";
+  }
+});
+
+document.getElementById("accountModal").addEventListener("click", function(e) {
+  if (e.target === this) closeModal();
+});
+</script>
+</body>
+</html>

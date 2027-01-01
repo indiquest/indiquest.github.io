@@ -23,11 +23,11 @@ section{padding:86px 0}.section-head{display:flex;justify-content:space-between;
 .games{background:#100b19}.toolbar{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:23px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{background:var(--panel);border:1px solid var(--line);color:#b8c5d5;padding:9px 15px;border-radius:999px;font-size:11px;font-weight:700}.filter.active,.filter:hover{background:var(--cyan);color:#ffffff;border-color:var(--cyan)}.search{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:10px 16px;color:white;min-width:220px;outline:none}.search:focus{border-color:var(--cyan)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.game{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.25s}.game:hover{transform:translateY(-6px);border-color:rgba(168,85,247,.60)}.poster{height:190px;background-size:cover;background-position:center;position:relative}.poster:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(9,7,17,.82))}.status{position:absolute;z-index:1;top:13px;left:13px;background:rgba(9,7,17,.82);border:1px solid var(--line);padding:5px 9px;border-radius:4px;font-size:9px;letter-spacing:1px;font-weight:800;text-transform:uppercase}.game-body{padding:17px}.game-top{display:flex;justify-content:space-between;align-items:start;gap:10px}.game h3{font:700 25px 'Barlow Condensed',sans-serif;text-transform:uppercase}.game p{color:var(--muted);font-size:11px;margin:7px 0 15px}.game-bottom{display:flex;justify-content:space-between;align-items:center}.genre-label{font-size:10px;color:var(--cyan);text-transform:uppercase;letter-spacing:1px;font-weight:800}.heart{background:none;border:1px solid var(--line);border-radius:50%;width:34px;height:34px;color:#a9b8c9;font-size:17px}.heart.saved{color:#ff7187;border-color:#ff7187}.empty{display:none;color:var(--muted);padding:35px;text-align:center;grid-column:1/-1}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}.stat{padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:14px}.stat strong{display:block;font:800 35px 'Barlow Condensed',sans-serif;color:var(--cyan)}.stat span{color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:1px}
-.about-layout{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-art{min-height:360px;border-radius:var(--radius);background:linear-gradient(145deg,rgba(66,232,224,.08),rgba(255,139,75,.08)),url('https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=1200&q=85') center/cover;border:1px solid var(--line);position:relative}.about-art:after{content:"PLAY • CREATE • EXPLORE";position:absolute;bottom:20px;left:20px;background:#08111e;padding:10px 14px;font-size:10px;font-weight:800;letter-spacing:2px;color:var(--cyan)}.about-copy h2{font:800 50px/.95 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:12px 0 18px}.about-copy p{color:var(--muted);font-size:13px;margin-bottom:15px}
-.community{padding:0 0 90px}.community-box{background:linear-gradient(110deg,#153144,#102039 60%,#1d2038);border:1px solid rgba(66,232,224,.2);border-radius:var(--radius);padding:45px;display:flex;justify-content:space-between;align-items:center;gap:25px}.community-box h2{font:800 42px/.95 'Barlow Condensed',sans-serif;text-transform:uppercase}.community-box p{color:#aebdcd;font-size:12px;margin-top:10px}.community-actions{display:flex;gap:10px;flex-wrap:wrap}
+.about-layout{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-art{min-height:360px;border-radius:var(--radius);background:linear-gradient(145deg,rgba(168,85,247,.12),rgba(211,107,255,.10)),url('https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=1200&q=85') center/cover;border:1px solid var(--line);position:relative}.about-art:after{content:"PLAY • CREATE • EXPLORE";position:absolute;bottom:20px;left:20px;background:#120b1d;padding:10px 14px;font-size:10px;font-weight:800;letter-spacing:2px;color:var(--cyan)}.about-copy h2{font:800 50px/.95 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:12px 0 18px}.about-copy p{color:var(--muted);font-size:13px;margin-bottom:15px}
+.community{padding:0 0 90px}.community-box{background:linear-gradient(110deg,#28123d,#1b1030 60%,#32194b);border:1px solid rgba(168,85,247,.25);border-radius:var(--radius);padding:45px;display:flex;justify-content:space-between;align-items:center;gap:25px}.community-box h2{font:800 42px/.95 'Barlow Condensed',sans-serif;text-transform:uppercase}.community-box p{color:#c5b4d6;font-size:12px;margin-top:10px}.community-actions{display:flex;gap:10px;flex-wrap:wrap}
 footer{border-top:1px solid var(--line);padding:28px 0;color:#8090a4;font-size:11px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:white}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,120px);background:var(--cyan);color:#ffffff;padding:12px 20px;border-radius:999px;font-weight:800;font-size:12px;z-index:100;transition:.3s;box-shadow:0 8px 30px #0008}.toast.show{transform:translate(-50%,0)}
-.modal{display:none;position:fixed;inset:0;background:#02050bd9;z-index:90;place-items:center;padding:20px}.modal.open{display:grid}.modal-card{width:min(440px,100%);background:var(--panel2);border:1px solid var(--line);border-radius:20px;padding:28px;position:relative}.close{position:absolute;right:18px;top:12px;background:none;border:0;color:white;font-size:25px}.modal-card h3{font:800 34px 'Barlow Condensed',sans-serif;text-transform:uppercase}.modal-card p{color:var(--muted);font-size:12px;margin:8px 0 18px}.modal-card input{width:100%;margin:6px 0;padding:12px;border-radius:8px;border:1px solid var(--line);background:#091321;color:white}.modal-card small{display:block;color:#8999ad;margin-top:12px;font-size:10px}
-@media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#0b1423;padding:20px 4%;flex-direction:column;align-items:start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav-actions .ghost{display:none}.hero{min-height:570px;background-position:60% center}.feature-card{grid-template-columns:1fr}.feature-image{min-height:230px}.feature-info{padding:28px}.grid{grid-template-columns:repeat(2,1fr)}.about-layout{grid-template-columns:1fr;gap:25px}.about-art{min-height:260px}.stats{grid-template-columns:repeat(2,1fr)}.community-box{align-items:start;flex-direction:column}}
+.modal{display:none;position:fixed;inset:0;background:#02050bd9;z-index:90;place-items:center;padding:20px}.modal.open{display:grid}.modal-card{width:min(440px,100%);background:var(--panel2);border:1px solid var(--line);border-radius:20px;padding:28px;position:relative}.close{position:absolute;right:18px;top:12px;background:none;border:0;color:white;font-size:25px}.modal-card h3{font:800 34px 'Barlow Condensed',sans-serif;text-transform:uppercase}.modal-card p{color:var(--muted);font-size:12px;margin:8px 0 18px}.modal-card input{width:100%;margin:6px 0;padding:12px;border-radius:8px;border:1px solid var(--line);background:#0d0915;color:white}.modal-card small{display:block;color:#8999ad;margin-top:12px;font-size:10px}
+@media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#120b1d;padding:20px 4%;flex-direction:column;align-items:start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav-actions .ghost{display:none}.hero{min-height:570px;background-position:60% center}.feature-card{grid-template-columns:1fr}.feature-image{min-height:230px}.feature-info{padding:28px}.grid{grid-template-columns:repeat(2,1fr)}.about-layout{grid-template-columns:1fr;gap:25px}.about-art{min-height:260px}.stats{grid-template-columns:repeat(2,1fr)}.community-box{align-items:start;flex-direction:column}}
 @media(max-width:520px){.nav{height:68px}.brand{font-size:23px}.links{top:68px}.nav-actions .pill{padding:10px 13px}.hero{min-height:550px}.hero-content{padding:75px 0}.hero p{font-size:13px}.section-head{align-items:start;flex-direction:column}.grid{grid-template-columns:1fr}.poster{height:210px}.community-box{padding:28px}.community-box h2{font-size:35px}section{padding:65px 0}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 
@@ -46,6 +46,14 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#8090a4;font-size:1
 .board-list{list-style:none}.board-list li{display:grid;grid-template-columns:34px 1fr auto;align-items:center;gap:10px;padding:13px 0;border-bottom:1px solid var(--line);font-size:12px}.board-list li:last-child{border:0}.rank{font:800 20px 'Barlow Condensed',sans-serif;color:#d8a5ff}.board-list small{display:block;color:var(--muted);font-size:10px}.points{font-weight:800;color:#e9c7ff}.board-note{font-size:10px;color:var(--muted);margin-top:12px}
 .achievement-list{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.badge{padding:8px 10px;border:1px solid #75439b;border-radius:8px;background:#211332;color:#e7c6ff;font-size:10px;font-weight:800}
 @media(max-width:800px){.player-grid{grid-template-columns:1fr}.player-card,.board-card{padding:20px}.links{max-height:75vh;overflow:auto}}
+
+
+.auth-status{font-size:11px;color:#d9b5ff;max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.auth-tabs{display:flex;gap:8px;margin:16px 0}
+.auth-tab{flex:1;padding:10px;border:1px solid var(--line);border-radius:8px;background:#0d0915;color:#cbb6dc;font-weight:800;font-size:11px}
+.auth-tab.active{background:var(--cyan);color:white;border-color:var(--cyan)}
+.auth-message{min-height:18px;font-size:11px;color:#d9b5ff;margin-top:10px}
+.auth-extra{font-size:10px;color:#9aa9bd;margin-top:10px}
 
 </style>
 </head>
@@ -103,15 +111,160 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#8090a4;font-size:1
 </main>
 <footer><div class="wrap foot"><div><strong class="brand">INDI<span>·</span>QUEST</strong><br>© <span id="year"></span> Indi-Quest. All rights reserved.</div><div>PLAY WITH PURPOSE. EXPLORE WITHOUT LIMITS.</div><div><a href="#home">BACK TO TOP ↑</a></div></div></footer>
 <div class="toast" id="toast" role="status"></div>
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-card"><button class="close" id="closeModal" aria-label="Close">×</button><div class="kicker">WELCOME, PLAYER</div><h3 id="modalTitle">Join the quest</h3><p>This demo form is a front-end preview. Real accounts and email subscriptions need a secure backend service.</p><input type="text" placeholder="Your name" aria-label="Your name"><input type="email" placeholder="Email address" aria-label="Email address"><button class="pill" style="width:100%;margin-top:10px" onclick="notify('Thanks for your interest! Connect a backend to collect sign-ups.')">COUNT ME IN ↗</button><small>No information is sent or stored by this demo form.</small></div></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="close" id="closeModal" aria-label="Close">×</button>
+    <div class="kicker">INDI-QUEST ACCOUNT</div>
+    <h3 id="modalTitle">Welcome, player</h3>
+    <p id="authIntro">Sign in or create your player account to use Indi-Quest.</p>
+    <div class="auth-tabs">
+      <button class="auth-tab active" id="loginTab" type="button">LOGIN</button>
+      <button class="auth-tab" id="signupTab" type="button">SIGN UP</button>
+    </div>
+    <form id="authForm">
+      <input id="authName" type="text" maxlength="20" placeholder="Player name (for sign up)" autocomplete="nickname">
+      <input id="authEmail" type="email" placeholder="Email address" autocomplete="email" required>
+      <input id="authPassword" type="password" placeholder="Password (minimum 6 characters)" autocomplete="current-password" minlength="6" required>
+      <button class="pill" id="authSubmit" type="submit" style="width:100%;margin-top:10px">LOGIN ↗</button>
+    </form>
+    <button class="pill ghost" id="logoutBtn" type="button" style="display:none;width:100%;margin-top:10px">LOG OUT</button>
+    <div class="auth-message" id="authMessage" role="status"></div>
+    <div class="auth-extra">Email verification may be required. Never share your password with anyone.</div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 function notify(message){const t=$('#toast');t.textContent=message;t.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.remove('show'),2600)}
 $('#year').textContent=new Date().getFullYear();
 $('#menuBtn').addEventListener('click',()=>$('#navLinks').classList.toggle('open'));
 $$('#navLinks a').forEach(a=>a.addEventListener('click',()=>$('#navLinks').classList.remove('open')));
-const modal=$('#modal');$('#accountBtn').onclick=()=>modal.classList.add('open');$('#closeModal').onclick=()=>modal.classList.remove('open');modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.classList.remove('open')});
+
+const modal=$('#modal');
+$('#accountBtn').onclick=()=>modal.classList.add('open');
+$('#closeModal').onclick=()=>modal.classList.remove('open');
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.classList.remove('open')});
 $('#updatesBtn').onclick=()=>modal.classList.add('open');
+
+// Supabase browser client: publishable key is intended for public browser use.
+// Database secret/service-role keys must NEVER be placed in this file.
+const SUPABASE_URL='https://wpsnyqsswyqobxpubrhr.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY='sb_publishable_iF47kFNQumAYPw308q3m9A_SlPEMUwb';
+const supabaseClient=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
+
+let authMode='login';
+let currentUser=null;
+function setAuthMessage(message,isError=false){
+  const el=$('#authMessage');
+  el.textContent=message;
+  el.style.color=isError?'#ff9aa9':'#d9b5ff';
+}
+function setAuthMode(mode){
+  authMode=mode;
+  const signup=mode==='signup';
+  $('#loginTab').classList.toggle('active',!signup);
+  $('#signupTab').classList.toggle('active',signup);
+  $('#authName').style.display=signup?'block':'none';
+  $('#authPassword').autocomplete=signup?'new-password':'current-password';
+  $('#authSubmit').textContent=signup?'CREATE ACCOUNT ↗':'LOGIN ↗';
+  $('#authIntro').textContent=signup?'Create your Indi-Quest player account.':'Sign in to your Indi-Quest player account.';
+  $('#authMessage').textContent='';
+}
+$('#loginTab').onclick=()=>setAuthMode('login');
+$('#signupTab').onclick=()=>setAuthMode('signup');
+setAuthMode('login');
+
+function updateAuthUI(user){
+  currentUser=user||null;
+  const status=$('#authStatus');
+  if(user){
+    const displayName=user.user_metadata?.display_name || user.email?.split('@')[0] || 'Player';
+    status.hidden=false;
+    status.textContent='PLAYER: '+displayName;
+    $('#accountBtn').textContent='MY ACCOUNT';
+    $('#authName').style.display='none';
+    $('#authEmail').style.display='none';
+    $('#authPassword').style.display='none';
+    $('#authSubmit').style.display='none';
+    $('#loginTab').style.display='none';
+    $('#signupTab').style.display='none';
+    $('#logoutBtn').style.display='block';
+    $('#modalTitle').textContent='You are signed in';
+    $('#authIntro').textContent='Signed in as '+user.email;
+    setAuthMessage('Your account session is active on this device.');
+  }else{
+    status.hidden=true;
+    $('#accountBtn').textContent='LOGIN / SIGN UP';
+    $('#authName').style.display=authMode==='signup'?'block':'none';
+    $('#authEmail').style.display='block';
+    $('#authPassword').style.display='block';
+    $('#authSubmit').style.display='block';
+    $('#loginTab').style.display='block';
+    $('#signupTab').style.display='block';
+    $('#logoutBtn').style.display='none';
+    $('#modalTitle').textContent='Welcome, player';
+    setAuthMode(authMode);
+  }
+}
+
+$('#authForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const email=$('#authEmail').value.trim();
+  const password=$('#authPassword').value;
+  const name=$('#authName').value.trim();
+  const submit=$('#authSubmit');
+  submit.disabled=true;
+  submit.textContent='PLEASE WAIT…';
+  setAuthMessage('Connecting securely…');
+  try{
+    if(authMode==='signup'){
+      if(!name){setAuthMessage('Please enter your player name.',true);return;}
+      const {data,error}=await supabaseClient.auth.signUp({
+        email,password,
+        options:{
+          data:{display_name:name},
+          emailRedirectTo:'https://indiquest.github.io/'
+        }
+      });
+      if(error) throw error;
+      if(data.session){
+        setAuthMessage('Account created and signed in successfully!');
+      }else{
+        setAuthMessage('Account created! Check your email and confirm your address before logging in.');
+      }
+    }else{
+      const {error}=await supabaseClient.auth.signInWithPassword({email,password});
+      if(error) throw error;
+      setAuthMessage('Login successful!');
+    }
+  }catch(err){
+    setAuthMessage(err.message||'Authentication failed. Please try again.',true);
+  }finally{
+    submit.disabled=false;
+    submit.textContent=authMode==='signup'?'CREATE ACCOUNT ↗':'LOGIN ↗';
+  }
+});
+
+$('#logoutBtn').onclick=async()=>{
+  const {error}=await supabaseClient.auth.signOut();
+  if(error){setAuthMessage(error.message,true);return;}
+  setAuthMode('login');
+  setAuthMessage('You have been logged out.');
+};
+
+supabaseClient.auth.getSession().then(({data})=>updateAuthUI(data.session?.user||null));
+supabaseClient.auth.onAuthStateChange((_event,session)=>{
+  updateAuthUI(session?.user||null);
+  if(session?.user){
+    const cloudName=session.user.user_metadata?.display_name;
+    if(cloudName && player.name==='Quest Player'){
+      player.name=cloudName;savePlayer();renderPlayer();renderBoard();
+    }
+  }
+});
+
 let saved=JSON.parse(localStorage.getItem('indiquest-saved')||'[]');
 function renderSaved(){ $$('.heart').forEach(b=>{let on=saved.includes(b.dataset.save);b.classList.toggle('saved',on);b.textContent=on?'♥':'♡'});$('#savedCount').textContent=saved.length}
 $$('.heart').forEach(b=>b.addEventListener('click',()=>{const n=b.dataset.save;saved=saved.includes(n)?saved.filter(x=>x!==n):[...saved,n];localStorage.setItem('indiquest-saved',JSON.stringify(saved));renderSaved();notify(saved.includes(n)?'Added to your saved games.':'Removed from saved games.')}));renderSaved();
